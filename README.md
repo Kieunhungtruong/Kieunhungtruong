@@ -19,4 +19,4 @@ I am an aspiring **data scientist** based in Ho Chi Minh City. I work with large
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/truongnhung2002/) · [Kaggle](https://www.kaggle.com/nhungtrngthkiu) · nhungttk@ueh.edu.vn
+[LinkedIn](https://www.linkedin.com/in/truongnhung2002/) · [Kaggle](https://www.kaggle.com/nhungtrngthkiu) · ttkieunhung@gmail.com
